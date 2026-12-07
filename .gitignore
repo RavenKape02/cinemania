@@ -13,9 +13,12 @@ dist-ssr
 .next
 next-env.d.ts
 *.local
+.env
+.env.local
 .env.*.local
 
 # Editor directories and files
+.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -24,4 +27,3 @@ next-env.d.ts
 *.njsproj
 *.sln
 *.sw?
-config.bat
